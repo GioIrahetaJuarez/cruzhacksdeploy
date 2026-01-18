@@ -1,0 +1,232 @@
+.homepage-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    padding: 20px;
+    gap: 20px;
+}
+
+.list-container {
+    width: 300px;
+    background-color: white;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-radius: 15px;
+    direction:rtl; 
+}
+
+.list-item {
+    background-color: #d3d3d3;
+    padding: 10px 20px 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction:ltr; 
+}
+
+.list-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 5px;
+}
+
+.list-item-date {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 8px 16px;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    flex-shrink: 0;
+    margin-top: 10px;
+}
+
+.list-item:hover {
+    background-color: #c0c0c0;
+}
+
+.map-container {
+    flex: 1;
+    position: relative;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.map-window {
+    width: 100%;
+    height: 100%;
+    background-color: #d0d0d0;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.map-svg {
+    width: 100%;
+    height: 100%;
+}
+
+.event-popup-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    z-index: 1000;
+}
+
+.event-popup-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 90%;
+}
+
+.event-popup-form h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #f9bf00;
+    box-shadow: 0 0 5px rgba(249, 191, 0, 0.3);
+}
+
+.form-group p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-submit,
+.btn-cancel {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit {
+    background-color: #f9bf00;
+    color: #333;
+}
+
+.btn-submit:hover {
+    background-color: #e6a800;
+}
+
+.btn-cancel {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-cancel:hover {
+    background-color: #aaa;
+}
+
+.parameter-window {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 200px;
+    background-color: #696969;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.parameter-window h3 {
+    margin: 0;
+    color: white;
+    font-size: 16px;
+}
+
+.create-button {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #696969;
+    color: white;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.create-button:hover {
+    background-color: #505050;
+}
+
+h2 {
+    font-size: 1em;
+    padding: 0px;
+}
+
+.i {
+    margin: 0px;
+    padding: 0px;
+    line-height: 0%;
+}
+
+#logoImage {
+    width: 50%;
+}
